@@ -234,6 +234,23 @@ Beispiel: Phase 4 findet ein fehlendes `?.` bei einem API-Response → Agent suc
 10. **Wenn Meta-Research nachhaltig nützliche Erkenntnisse liefert** → In CLAUDE.md oder Memory-Dateien schreiben damit auch ZUKÜNFTIGE Conversations davon profitieren
 11. **Neue Self-Fix-Patterns dokumentieren:** Wenn ein bestimmter Selbstkorrektur-Ansatz gut funktioniert hat (z.B. "erst Pattern suchen, dann alle Instanzen auf einmal fixen statt einzeln") → als Feedback-Memory speichern
 
+### 9d) NS-Framework selbst updaten (PFLICHT nach Runde 14)
+**Das NS-Framework lebt in einem shared GitHub-Repo und verbessert sich mit jeder Anwendung.**
+
+Nach der letzten Runde (14) — oder wenn eine Runde ein signifikantes Prozess-Improvement identifiziert:
+
+1. **`git pull` im ns-framework Repo** (`~/ns-framework`) — neueste Version holen (tsogt könnte Updates gepusht haben)
+2. **`ns.md` updaten** — Verbesserungen einarbeiten:
+   - Neue Check-Items die sich bewährt haben → in Phase 4 einfügen
+   - Bessere Agent-Prompts/Strategien → in die relevante Phase schreiben
+   - Neue Phasen-Schritte oder Regeln die gefehlt haben
+   - Ineffektive Schritte entfernen oder umformulieren
+3. **`CHANGELOG.md` updaten** — Was wurde geändert, warum, wer hat es identifiziert
+4. **Commit + Push** ins ns-framework Repo
+5. **Merge-Konflikte lösen** falls tsogt parallel Änderungen gepusht hat
+
+**WICHTIG:** Nur BEWÄHRTE Verbesserungen committen. Nicht jede Idee, sondern nur was sich in der Praxis als besser erwiesen hat. Qualität > Quantität.
+
 **Die Checkliste UND der Prozess selbst wachsen mit jeder Runde.** Runde 5 arbeitet nicht nur gründlicher, sondern auch SCHLAUER als Runde 1.
 
 ---
