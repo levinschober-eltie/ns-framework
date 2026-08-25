@@ -2,11 +2,18 @@
 
 Self-improving autonomous deep-work cycle for Claude Code.
 
-## Was ist NS?
+## Was ist NS? (v4)
 
-Ein 14-Runden Deep-Work-Zyklus der jedes Projekt systematisch durchhärtet. 9 Phasen pro Runde, 6 parallele Audit-Perspektiven, Snowball-Research, Pattern-Extrapolation.
+Ein **konvergenter, adversarialer** Deep-Audit-Zyklus, der jedes Projekt systematisch durchhärtet. Kern:
+- **Multi-Lens Discovery** über die generische Engine `ns-round-engine.mjs` (Workflow-Tool) — parallele read-only Finder, eine Linse pro Angriffsfläche.
+- **Adversariales Refute-Verify** je Finding — perspektiv-diverse Verifier (Falsifizierer/Angreifer/Kontext-Prüfer), strikte Mehrheit, risikoskaliert (S→3, A→2, B/C/D→1). Ersetzt das alte Codex-Gate; läuft Codex-unabhängig.
+- **Konvergenz-Exit** statt fixer Rundenzahl: 2 cleane Runden in Folge (kein bestätigtes Finding ≥ B), mit Hardening-Vorstufe und Min-/Max-Grenzen.
+- **Autonomie-Gating**: Verifier klassifiziert `auto-fix-*` (NS fixt selbst auf dem Branch) vs. `handoff-*` (Empfehlung/ADR).
+- **Pattern-Extrapolation**, Finding-Backlog mit Root-Cause + Akzeptanzkriterium, Report + Resume.
 
-**Das Besondere:** Phase 9 jeder Runde verbessert das Framework selbst. Jede Anwendung macht NS besser.
+`ns.md` = Masterprompt (Prozess + Lens-Bibliothek). `ns-round-engine.mjs` = generischer Motor (Repo/Brief/Linsen/Guardrails als `args`).
+
+**Das Besondere:** Self-Evolve (§14) nach jedem Lauf verbessert Framework + Lens-Bibliothek. Jede Anwendung macht NS besser.
 
 ## Setup
 
